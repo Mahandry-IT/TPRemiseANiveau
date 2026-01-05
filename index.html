@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>StoryBlocks</title>
+
+    <!-- CSS minimal autorisé pour remplacer l'attribut border obsolète -->
+    <!-- <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+    </style> -->
+</head>
+
+<body>
+
+<header>
+    <h1>Projet Universitaire : Système de Gestion de Bibliothèque</h1>
+
+    <nav aria-label="Navigation principale">
+        <ul>
+            <li><a href="#presentation">Présentation</a></li>
+            <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+            <li><a href="#planning">Planning</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+
+    <section id="presentation">
+        <h2>Présentation du projet</h2>
+
+        <article>
+            <!-- Un article doit toujours avoir un titre -->
+            <h3>Description du projet</h3>
+
+            <p>
+                Ce projet universitaire a pour objectif de concevoir une application
+                permettant de gérer les emprunts et retours de livres dans une bibliothèque.
+            </p>
+
+            <figure>
+                <img src="assets/bibliotheque.jpg"
+                     width="320"
+                     alt="Image illustrant une bibliothèque universitaire">
+                <figcaption>Illustration du concept de bibliothèque numérique</figcaption>
+            </figure>
+        </article>
+    </section>
+
+    <aside>
+        <h3>Informations complémentaires</h3>
+        <p>
+            Projet réalisé par des étudiants en informatique dans le cadre
+            du module Développement Web.
+        </p>
+    </aside>
+
+    <section id="fonctionnalites">
+        <h2>Fonctionnalités principales</h2>
+
+        <ul>
+            <li>Gestion des livres</li>
+            <li>Gestion des utilisateurs</li>
+            <li>Suivi des emprunts</li>
+        </ul>
+
+        <video controls width="400">
+            <source src="assets/demo-projet.mp4" type="video/mp4">
+            Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+    </section>
+
+    <section>
+        <h2>Localisation de la faculté</h2>
+
+        <iframe
+            src="https://www.openstreetmap.org/export/embed.html"
+            width="400"
+            height="300"
+            title="Carte de localisation de la faculté">
+        </iframe>
+    </section>
+
+    <section id="planning">
+        <h2>Planning du projet</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Semaine</th>
+                    <th>Activité</th>
+                    <th>Responsable</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Semaine 1</td>
+                    <td>Analyse des besoins</td>
+                    <td>Équipe complète</td>
+                </tr>
+                <tr>
+                    <td>Semaine 2</td>
+                    <td>Conception UML</td>
+                    <td>Chef de projet</td>
+                </tr>
+                <tr>
+                    <td>Semaine 3</td>
+                    <td>Développement</td>
+                    <td>Développeurs</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="contact">
+        <h2>Formulaire de contact</h2>
+
+        <form data-project="bibliotheque-universitaire">
+            <div>
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+            </div>
+
+            <div>
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email"
+                       placeholder="exemple@email.com" required>
+            </div>
+
+            <div>
+                <label for="password">Mot de passe :</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+
+            <div>
+                <label for="date">Date :</label>
+                <input type="date" id="date" name="date">
+            </div>
+
+            <div>
+                <label for="telephone">Téléphone :</label>
+                <input type="tel" id="telephone" name="telephone"
+                       pattern="[0-9]{10}" placeholder="0341234567">
+            </div>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 – StoryBlocks</p>
+</footer>
+
+</body>
+</html>
