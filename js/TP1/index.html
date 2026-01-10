@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>TP1 - Remise à niveau</title>
+    <script src="./assets/js/script.js"></script>
+</head>
+<body>
+    <main>
+        <h1>TP1 - Remise à niveau JavaScript</h1>
+
+        <section id="number-form">
+            <h2>Formulaire d'insertion des nombres</h2>
+            <label for="numbers">Veuillez entrer des nombres séparés par des virgules :</label>
+            <input type="text" name="numbers" id="numbers" placeholder="10, 9, 0, 7">
+            <button type="button" onclick="generateTableData()">Valider</button>
+        </section>
+
+        <section id="parity-number">
+            <h2>Parité des nombres</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body-parity">
+                </tbody>
+            </table>
+        </section>
+
+        <section id="parity-number-ordered">
+            <h2>Parité des nombres triés</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Type</th>
+                    </tr>
+                </thead>
+                <tbody id="table-body-parity-ordered">
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 – Mahandry ANDRIANANTENAINA</p>
+    </footer>
+</body>
+</html>
